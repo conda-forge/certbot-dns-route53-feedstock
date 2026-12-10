@@ -1,5 +1,5 @@
 context:
-  version: "5.10.0"
+  version: "5.11.0"
 
 package:
   name: certbot-dns-route53
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-route53/certbot_dns_route53-${{ version }}.tar.gz
-  sha256: 1c30ae56134673c62a7bd4d39516b35c20eee8bb4cfa1788393fc48fdca0b44e
+  sha256: df9b81d804841a06ff6247c07c16fcd0489c7a81d6109055fd1962d4999f3812
 
 build:
   noarch: python
